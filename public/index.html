@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Tracker</title>
+  </head>
+  <body>
+    <h1>Study Tracker</h1>
+
+    <p>Progresso: <strong id="progress">0%</strong></p>
+
+    <form id="topic-form">
+      <input
+        id="title-input"
+        type="text"
+        placeholder="Titolo argomento"
+        required
+      />
+      <input
+        id="module-input"
+        type="text"
+        placeholder="Modulo (es. Modulo 3)"
+        required
+      />
+      <button type="submit">Aggiungi</button>
+    </form>
+
+    <ul id="topic-list"></ul>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
